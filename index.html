@@ -656,7 +656,7 @@ body.report-on .sheet{display:none}
     <p class="dots">· · ·</p>
     <p>만세력 계산은 입춘·12절기 시각(한국 표준시)과 율리우스 적일로 산출하고,<br>
     해석과 점수는 참고용 지표예요. 같은 사주라도 유파에 따라 풀이가 다를 수 있습니다.</p>
-    <p style="margin-top:6px;opacity:.8">2027 정미년은 입춘 2월 4일 10:43(한국 표준시)부터, 월주는 12절입 기준입니다.<br>
+    <p style="margin-top:6px;opacity:.8">2027 정미년은 입춘 2월 4일 10시 45분경(한국 표준시)부터, 월주는 12절입 기준입니다.<br>
     태어난 시각을 모르면 6글자로 보고, 밤 11시 이후 출생은 그날 일주로 계산해요.</p>
     <p style="margin-top:8px"><a href="https://somo0617-bit.github.io/saju-2027/" style="color:var(--gold);text-decoration:underline;text-underline-offset:2px">somo0617-bit.github.io/saju-2027</a> · 스레드 @legse20</p>
   </footer>
@@ -1343,7 +1343,7 @@ function renderMoney(c,nm){
    + '<div class="calcwrap">'
    + '<p class="calc">세운 관계 — '+yr.say+'</p>'
    + '<p class="calc">점수 산출 — '+sc.why+' = '+sc.score+'점 (재물 지표는 십신·오행 분포로 계산하는 참고값)</p>'
-   + '<p class="note-row">세운은 2027년 2월 4일 입춘(10:43)부터 丁未로 바뀝니다. 그전 1월은 병오년 辛丑월이에요.</p>'
+   + '<p class="note-row">세운은 2027년 2월 4일 입춘(10시 45분경)부터 丁未로 바뀝니다. 그전 1월은 병오년 辛丑월이에요.</p>'
    + '</div>'
    + '</div></div>';
 
@@ -1638,7 +1638,7 @@ function reportHTML(c,nm){
    +(c.hour===null?'시간 모름':ZHI_KO[Math.floor((c.hour+1)/2)%12]+'시')+' · '+gen+'</span>'
    +'<span class="tag">일간 '+GAN[c.ds]+'('+GAN_KO[c.ds]+') '+EL[GE[c.ds]]+'</span></div>'
    +'<div class="rp-pil">'+pil+'</div>'
-   +'<div class="who"><span class="meta">세운 丁未 · 2027년 2월 4일 입춘 10:43부터 · 2027년 1월은 병오년 辛丑월</span></div></div>';
+   +'<div class="who"><span class="meta">세운 丁未 · 2027년 2월 4일 입춘 10시 45분경부터 · 2027년 1월은 병오년 辛丑월</span></div></div>';
   h+='<div class="rp-sum">'
    +sumBox('2027 재물운', R.year.score+'점', MONEY[c.ds].kw.join(' · '))
    +sumBox('상반기 / 하반기', R.up1+' / '+R.up2+'점', R.up1>=R.up2?'상반기에 벌고 하반기에 지키는 해':'하반기에 커지는 해 — 상반기는 준비')
