@@ -1031,6 +1031,7 @@ var CONFIG={
   threads:'@legse20',
   threadsUrl:'https://www.threads.net/@legse20',
   siteUrl:'https://somo0617-bit.github.io/saju-2027/',
+  applyUrl:'https://docs.google.com/forms/d/e/1FAIpQLScHkMgae0bLwQms7L6JrKGx7cnRl9qP_CHWhlTdNp7Ej_kGZw/viewform?usp=pp_url&entry.878974770=2027%20%EC%A0%95%EB%AF%B8%EB%85%84%20%EC%82%AC%EC%A3%BC%20%EC%A0%95%EB%B0%80%20%EB%A6%AC%ED%8F%AC%ED%8A%B8%20%283%2C900%EC%9B%90%29', /* Google Forms 신청서(2027 사주 정밀 리포트 프리필) */
   email:'',                 /* 회신 메일 주소(선택). 비우면 스레드 안내만 나갑니다 */
   trialCode:'2027',         /* 체험 코드: 12개월 전체 리포트 잠금 해제 */
   unlockHash:'report-full', /* 주소 끝에 #report-full 을 붙이면 전체 리포트가 열립니다 */
@@ -1443,7 +1444,7 @@ function renderMoney(c,nm){
    + '</div>'
    + '<p class="rwarn" style="margin-top:7px"><b>주의</b> '+m0.warn+'</p></div>'
    + '<p class="hint" style="margin-top:10px">나머지 11개월의 문장 리포트와 추천 행동, 2028년 상반기 6개월 미리보기는 신청 후 PDF로 보내 드립니다.</p>'
-   + '<div class="prem-cta"><button class="btn-main" type="button" id="btn-prem">정밀 리포트 신청 · <span class="price">'+CONFIG.priceText+'</span></button></div>'
+   + '<div class="prem-cta"><button class="btn-main" type="button" id="btn-prem">'+CONFIG.priceText+' 정밀 리포트 신청하기</button></div>'
    + '<div class="prem-cta2"><button class="btn-ghost" type="button" id="btn-trial">체험 코드로 12개월 전체 보기</button></div>'
    + '</div>';
 
@@ -1534,6 +1535,7 @@ function chartFromState(){
   return chart(+p[0],+p[1],+p[2],t);
 }
 function openPremium(){
+  if(CONFIG.applyUrl){ window.location.href=CONFIG.applyUrl; return; }
   modalMode='apply';
   var c=lastChart||chartFromState();
   var gen=(state.gen==='f')?'여성':'남성';
